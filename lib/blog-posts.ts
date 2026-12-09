@@ -98,7 +98,7 @@ Darkness, rain, and snow make a stopped car much harder to see. Leave your hazar
     date: "February 5, 2026",
     image: "/blog/prepare-vehicle-winter-bc.jpg",
     slug: "prepare-vehicle-winter-bc",
-    keywords: ["winter driving BC", "winter car maintenance", "winter tires BC", "prepare car winter"],
+    keywords: ["winter driving BC", "winter car maintenance", "winter tires BC", "prepare car winter", "winter car battery"],
     content: `
 British Columbia winters can be unpredictable, from icy roads in the Lower Mainland to heavy snowfall in the Fraser Valley. Preparing your vehicle before the cold sets in can prevent breakdowns and keep you safe.
 
@@ -487,7 +487,7 @@ Follow up with your body shop or ICBC repair facility within a day or two. Keep 
     heroImage: { src: "/image/generated/blog-winter-windshield-scraper.webp", alt: "Gloved hand scraping snow off a car windshield on a snowy street", width: 1600, height: 900 },
     slug: "bc-winter-roadside-safety-checklist",
     featured: true,
-    keywords: ["bc winter driving checklist", "winter roadside safety bc", "winter car kit bc", "winter tires bc", "lower mainland winter driving"],
+    keywords: ["bc winter driving checklist", "winter roadside safety bc", "winter car kit bc", "winter tires bc", "lower mainland winter driving", "winter battery check bc"],
     content: `
 BC winters vary from icy highway corridors on the Coquihalla to wet but mild commutes through Surrey and Burnaby, but the Lower Mainland gets its share of freezing rain, overnight ice, and the occasional heavy snowfall that catches drivers off guard. This checklist covers what to do before the cold arrives and what to carry if things go wrong on the road.
 
